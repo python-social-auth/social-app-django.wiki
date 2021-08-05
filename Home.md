@@ -1,0 +1,1 @@
+For general processes, please refer to the social-core Wiki: https://github.com/python-social-auth/social-core/wiki
